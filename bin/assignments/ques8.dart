@@ -13,7 +13,7 @@ void main(){
       print(" Good");
       break;
     case'D':
-      print("e Can Do Better");
+      print(" Can Do Better");
       break;
 
     case'F':
